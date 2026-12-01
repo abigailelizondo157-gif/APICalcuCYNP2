@@ -7,10 +7,11 @@ go
 -- CREACIÓN DE LA TABLA DE HISTORIAL
 -- =============================================
 CREATE TABLE dbo.HistorialConversiones (
-    identificador INT IDENTITY(1,1) PRIMARY KEY,
-    tipo_operacion VARCHAR(100) NOT NULL,
-    valor_entrada VARCHAR(64) NOT NULL,
-    valor_salida VARCHAR(64) NOT NULL,
+    ID INT IDENTITY(1,1) PRIMARY KEY,
+    TipoOperacion VARCHAR(100) NOT NULL,  
+    ValorEntrada VARCHAR(64) NOT NULL,
+    ValorSalida VARCHAR(64) NOT NULL,
+    FechaRegistro DATETIME DEFAULT GETDATE(),
     fecha_creacion DATETIME2(0) NOT NULL DEFAULT SYSDATETIME(),
     usuario_creacion NVARCHAR(128) NOT NULL DEFAULT ORIGINAL_LOGIN(),
     fecha_modificacion DATETIME2(0) NULL,
