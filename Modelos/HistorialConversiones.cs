@@ -2,13 +2,14 @@
 {
     public sealed class HistorialConversiones
     {
-        public int Identificador { get; init; }
-        public string TipoOperacion { get; init; } = string.Empty;
-        public string ValorEntrada { get; init; } = string.Empty;
-        public string ValorSalida { get; init; } = string.Empty;
-        public DateTime FechaCreacion { get; init; }
-        public string UsuarioCreacion { get; init; } = string.Empty;
-        public DateTime? FechaModificacion { get; init; }
-        public string? UsuarioModificacion { get; init; }
+        public int Id { get; init; }
+        public string Tipo_Operacion { get; init; } = string.Empty;
+        public string Valor_Entrada { get; init; } = string.Empty;
+        public string Valor_Salida { get; init; } = string.Empty;
+        public DateTime Fecha_Registro { get; init; }
+        public DateTime Fecha_Creacion { get; init; }
+        public string Usuario_Creacion { get; init; } = string.Empty;
+        public DateTime? Fecha_Modificacion { get; init; }
+        public string? Usuario_Modificacion { get; init; }
     }
 }
