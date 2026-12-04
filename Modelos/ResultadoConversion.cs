@@ -9,6 +9,8 @@ namespace APICalcu.Modelos
 
         public string Valor_Entrada { get; init; } = string.Empty;
 
-        public string ValorSalida { get; init; } = string.Empty;
+        public string Valor_Salida { get; init; } = string.Empty;
+
+        public int? Id_Historial { get; init; }
     }
 }

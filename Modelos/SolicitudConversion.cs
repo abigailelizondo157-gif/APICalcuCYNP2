@@ -2,7 +2,7 @@
 
 namespace APICalcu.Modelos
 {
-    public sealed class SolicitudConversion
+    public class SolicitudConversion
     {
         [Required(ErrorMessage = "Ingrese el valor que desea convertir.")]
         [RegularExpression(@"[0-9A-Fa-f]{1,64}",
